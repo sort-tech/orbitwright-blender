@@ -1,29 +1,22 @@
 Copyright (c) 2026 Orbitwright (github.com/sort-tech)
 
-The Blender files in this repository are licensed under the Creative Commons
-Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+The Blender files, images and documentation in this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
-  Summary:    https://creativecommons.org/licenses/by-nc/4.0/
-  Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+  Summary:    https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Additional permission for individual creators
----------------------------------------------
-On top of CC BY-NC 4.0, an individual creator (one person, or a one-person
-business) may use these files commercially inside their own work, such as
-monetised videos, streams, courses, books, prints, games and apps, with credit:
+You may share and adapt the files for any purpose, including commercially,
+as long as you give appropriate credit, provide a link to the license, and
+indicate if changes were made. Suggested credit:
 
-  3D model: Orbitwright - https://github.com/sort-tech/orbitwright-blender
-
-This extra permission does not allow:
-  - reselling or redistributing the files themselves (as-is or modified),
-    including in asset packs or model marketplaces;
-  - using the files to train or evaluate AI models;
-  - commercial use by companies, studios or agencies (ask via GitHub issues).
+  3D model: Orbitwright - https://github.com/sort-tech/orbitwright-blender (CC BY 4.0)
 
 Third-party material
 --------------------
 Models are based on NASA 3D Resources (https://science.nasa.gov/3d-resources/).
 NASA does not endorse Orbitwright or this repository. NASA logos and insignia
 are not licensed here and have been removed from the textures.
+"Orbitwright" and its logo are not licensed here.
 
 The files are provided "as is", without warranty of any kind.

@@ -16,24 +16,21 @@ with the parts, what was changed from the source, and known limits.
 
 ## License — what you can do
 
-The files are under **CC BY-NC 4.0** with an extra permission for individual creators.
+The files are under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — the only condition is credit.
 The exact terms are in [`LICENSE`](LICENSE). In short:
 
-| You are… | You may… | You must… |
-| :--- | :--- | :--- |
-| Anyone | download, open, change, render, and share renders **non-commercially** (study, school, personal projects) | credit Orbitwright |
-| An **individual creator** (one person or a one-person business) | also use them **commercially inside your own work**: monetised YouTube videos, streams, courses, books, prints, games, apps | credit Orbitwright |
-| A company, studio or agency | use them non-commercially | ask first (open an issue) for commercial use |
+| You may… | You must… |
+| :--- | :--- |
+| download, open, change, render and share the files | **credit Orbitwright** with a link |
+| use them **commercially** — videos, streams, courses, books, prints, games, apps, client work | link to the license |
+| do this as a person, a company, a studio or a school | say if you changed the files |
 
-**Nobody may:**
-- resell or re-upload the `.blend` files, as-is or modified, including in asset packs or on model marketplaces
-- use the files to train or evaluate AI models
-- suggest that NASA or Orbitwright endorses your work
+You may not suggest that NASA or Orbitwright endorses your work.
 
 **Credit line:**
 
 ```text
-3D model: Orbitwright — https://github.com/sort-tech/orbitwright-blender
+3D model: Orbitwright — https://github.com/sort-tech/orbitwright-blender (CC BY 4.0)
 ```
 
 ### About NASA
@@ -58,6 +55,7 @@ Names are lowercase with hyphens.
 
 | Date | Change |
 | :--- | :--- |
+| 2026-12-12 | License changed to **CC BY 4.0** (credit only; commercial use open to everyone). Files downloaded earlier may still be used under CC BY-NC 4.0 or under CC BY 4.0. |
 | 2026-12-12 | Added **James Webb Space Telescope — deploy + explode rig** (`models/observatories/jwst-deploy-explode-rig/`), with stowed, deployed and exploded renders. New gold / kapton / blanket materials; floating aft-flap piece in the source fixed. |
 | 2026-12-06 | Added **Voyager 1/2 — explode rig** (`models/deep-space/voyager-explode-rig/`), with assembled and exploded renders. Plasma-wave antennas set to the real 10 m; NASA logo label removed from the body texture. |
 | 2026-12-06 | Repository opened with `LICENSE` (CC BY-NC 4.0 + individual-creator commercial permission). |
