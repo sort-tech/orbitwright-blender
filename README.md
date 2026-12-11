@@ -9,6 +9,7 @@ Every model here was used in a video.
 | | Model | Folder |
 | :--- | :--- | :--- |
 | <img src="models/deep-space/voyager-explode-rig/exploded.png" width="240"> | **Voyager 1/2 — explode rig** (6 parts, frames 1→60) | [`models/deep-space/voyager-explode-rig/`](models/deep-space/voyager-explode-rig/) |
+| <img src="models/observatories/jwst-deploy-explode-rig/deployed.png" width="240"> | **James Webb Space Telescope — deploy + explode rig** (stowed 1 → deployed 60 → exploded 150) | [`models/observatories/jwst-deploy-explode-rig/`](models/observatories/jwst-deploy-explode-rig/) |
 
 Each model folder has the `.blend` (textures packed inside), finished renders and a `README.md`
 with the parts, what was changed from the source, and known limits.
@@ -57,5 +58,6 @@ Names are lowercase with hyphens.
 
 | Date | Change |
 | :--- | :--- |
+| 2026-12-12 | Added **James Webb Space Telescope — deploy + explode rig** (`models/observatories/jwst-deploy-explode-rig/`), with stowed, deployed and exploded renders. New gold / kapton / blanket materials; floating aft-flap piece in the source fixed. |
 | 2026-12-06 | Added **Voyager 1/2 — explode rig** (`models/deep-space/voyager-explode-rig/`), with assembled and exploded renders. Plasma-wave antennas set to the real 10 m; NASA logo label removed from the body texture. |
 | 2026-12-06 | Repository opened with `LICENSE` (CC BY-NC 4.0 + individual-creator commercial permission). |
